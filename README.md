@@ -112,7 +112,6 @@ Python 3.10 or later with NumPy, pandas, SciPy, scikit-learn, Matplotlib, seabor
 If you use this code, please cite the paper (citation details will be added after publication) and the base paper:
 
 ```bibtex
-@article{almulla2025motionfusion,
   author  = {Almulla, H. K. and others},
   title   = {MotionFusion: A Robust Ensemble Learning Framework for Accurate Sensor-Based Human Activity Recognition},
   journal = {Iraqi Journal for Computer Science and Mathematics},
