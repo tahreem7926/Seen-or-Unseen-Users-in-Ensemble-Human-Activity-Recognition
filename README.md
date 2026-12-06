@@ -2,6 +2,7 @@
 
 **Tahreem Fatima** and **Malaika**
 Department of Artificial Intelligence and Data Science, FAST-NUCES, Islamabad, Pakistan
+
 i240025@isb.nu.edu.pk · i242025@isb.nu.edu.pk
 
 This repository contains the code that reproduces every number, table and figure in the paper. It re-evaluates **MotionFusion** (Almulla *et al.*, 2025), a stacking ensemble for sensor-based human activity recognition that reports 99.56 % accuracy on UCI-HAR without stating its data split.
@@ -48,7 +49,6 @@ The comparison is repeated over five random seeds.
 ```
 ├── motionfusion.ipynb   # complete experiment pipeline (all results, tables and figures)
 ├── requirements.txt     # Python dependencies
-├── LICENSE              # MIT License
 └── README.md
 ```
 
