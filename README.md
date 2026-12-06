@@ -240,7 +240,3 @@ If you use this code, please cite the paper (citation details will be added afte
 ## License
 
 This project is released under the [MIT License](LICENSE).
-
-## License
-
-This project is released under the [MIT License](LICENSE).
