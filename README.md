@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Seen or Unseen Users?: Evaluation leakage, error overlap and label-free adaptation in ensemble Human Activity Recognition.">
+</p>
+
 # Seen or Unseen Users? Evaluation Leakage, Error Overlap and Label-Free Adaptation in Ensemble Human Activity Recognition
 
 **Tahreem Fatima** and **Malaika**
@@ -7,6 +11,9 @@ i240025@isb.nu.edu.pk · i242025@isb.nu.edu.pk
 This repository contains the code that reproduces every number, table and figure in the paper. The paper re-evaluates **MotionFusion** (Almulla *et al.*, 2025), a stacking ensemble for sensor-based human activity recognition (HAR) that reports 99.56 % accuracy on UCI-HAR without stating its data split.
 
 ---
+
+<!-- Screenshot: save one as assets/screenshot.png (suggested: the accuracy-by-protocol chart from the notebook),
+     then replace this comment with: <p align="center"><img src="assets/screenshot.png" width="85%" alt="Seen or Unseen Users? screenshot"></p> -->
 
 ## Overview
 
@@ -154,3 +161,7 @@ If you use this code, please cite the paper (citation details will be added afte
 ## License
 
 This project is released under the [MIT License](LICENSE).
+
+---
+
+<p align="center"><sub>Part of the work at <a href="https://github.com/tahreem7926">github.com/tahreem7926</a></sub></p>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+<style>
+  .bn-bar { font: 500 11.5px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8a93b2; }
+  .bn-cat { font: 600 11px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #7aa2f7; letter-spacing: 2px; }
+  .bn-ttl { font: 700 34px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #e6e9f5; }
+  .bn-dsc { font: 400 15px 'Segoe UI', -apple-system, 'Helvetica Neue', Ubuntu, Arial, sans-serif; fill: #8a93b2; }
+  .bn-tag { font: 500 12px 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  .bn-shine { animation: bn-sweep 6s ease-in-out infinite; }
+  .bn-pulse { animation: bn-p 2.4s ease-in-out infinite; }
+  .bn-blink { animation: bn-p 2.4s ease-in-out infinite; }
+  .bn-up { transform-box: fill-box; transform-origin: 50% 100%; animation: bn-up 3.2s ease-in-out infinite alternate; }
+  .bn-draw { stroke-dasharray: 140; animation: bn-draw 3.2s ease-in-out infinite alternate; }
+  .bn-dash { animation: bn-dash 1.2s linear infinite; }
+  .bn-tick { stroke-dasharray: 14; stroke-dashoffset: 14; animation: bn-tick 2.7s ease infinite; }
+  .bn-in { opacity: 0; animation: bn-in .7s ease forwards; }
+  @keyframes bn-sweep { 0% { transform: translateX(-200px); } 60%,100% { transform: translateX(1100px); } }
+  @keyframes bn-p { 50% { opacity: .3; } }
+  @keyframes bn-up { from { transform: scaleY(.55); } to { transform: scaleY(1); } }
+  @keyframes bn-draw { from { stroke-dashoffset: 140; } to { stroke-dashoffset: 0; } }
+  @keyframes bn-dash { to { stroke-dashoffset: -18; } }
+  @keyframes bn-tick { 0%, 15% { stroke-dashoffset: 14; } 35%, 85% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 14; } }
+  @keyframes bn-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  
+  .bb-legL { animation: bb-step .5s ease-in-out infinite alternate; }
+  .bb-legR { animation: bb-step .5s .25s ease-in-out infinite alternate; }
+  .bb-bob { animation: bb-bob .5s ease-in-out infinite alternate; }
+  .bb-eyes { transform-box: fill-box; transform-origin: center; animation: bb-blink 4s infinite; }
+  .bb-cur { animation: bb-cur 1s steps(1) infinite; }
+  .bb-dots circle { animation: bb-dot 1s ease-in-out infinite; }
+  .bb-arm { transform-box: fill-box; transform-origin: 0% 100%; animation: bb-wave .6s ease-in-out infinite alternate; }
+  .bb-type { animation: bb-type .18s ease-in-out infinite alternate; }
+  @keyframes bb-step { to { transform: translateY(-3px); } }
+  @keyframes bb-bob { to { transform: translateY(-2px); } }
+  @keyframes bb-blink { 0%, 90%, 100% { transform: scaleY(1); } 94% { transform: scaleY(.1); } }
+  @keyframes bb-cur { 50% { opacity: 0; } }
+  @keyframes bb-dot { 50% { transform: translateY(-3px); } }
+  @keyframes bb-wave { from { transform: rotate(-25deg); } to { transform: rotate(25deg); } }
+  @keyframes bb-type { to { transform: translateY(-3px); } }
+</style>
+<defs>
+  <linearGradient id="bn-sh" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0"/><stop offset=".5" stop-color="#7aa2f7" stop-opacity=".9"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></linearGradient>
+  <radialGradient id="bn-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#7aa2f7" stop-opacity=".16"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></radialGradient>
+  <pattern id="bn-grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#1e2740"/></pattern>
+  <clipPath id="bn-c"><rect width="900" height="260" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#bn-c)">
+  <rect width="900" height="260" fill="#0f1524"/>
+  <rect x="620" y="36" width="280" height="224" fill="url(#bn-grid)" opacity=".7"/>
+  <circle cx="780" cy="170" r="150" fill="url(#bn-glow)"/>
+  <rect width="900" height="36" fill="#161e33"/>
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#1e2740"/>
+  <circle cx="20" cy="18" r="5" fill="#f7768e"/><circle cx="37" cy="18" r="5" fill="#e0af68"/><circle cx="54" cy="18" r="5" fill="#9ece6a"/>
+  <text x="450.0" y="22" text-anchor="middle" class="bn-bar">~/seen-or-unseen-users-in-ensemble-human-activity-recognition</text>
+  <text x="880" y="22" text-anchor="end" class="bn-bar">@tahreem7926</text>
+  <rect y="257" width="900" height="3" fill="#7aa2f7" fill-opacity=".25"/>
+  <rect class="bn-shine" x="0" y="257" width="160" height="3" fill="url(#bn-sh)"/>
+  <g class="bn-in">
+    <circle cx="44" cy="74" r="4" fill="#7aa2f7" class="bn-pulse"/>
+    <text x="56" y="78" class="bn-cat">MACHINE LEARNING</text>
+    <text x="40" y="124" class="bn-ttl">Seen or Unseen Users?</text>
+  </g>
+  <g class="bn-in" style="animation-delay:.2s"><text x="40" y="160" class="bn-dsc"><tspan x="40" dy="0">Evaluation leakage, error overlap and label-free adaptation in</tspan><tspan x="40" dy="22">ensemble Human Activity Recognition.</tspan></text></g>
+  <g class="bn-in" style="animation-delay:.4s"><rect x="40" y="208" width="68" height="26" rx="7" fill="#7aa2f7" fill-opacity=".1" stroke="#7aa2f7" stroke-opacity=".35"/><text x="51" y="225.5" class="bn-tag" fill="#7aa2f7">Python</text><rect x="115.6" y="208" width="113" height="26" rx="7" fill="#7aa2f7" fill-opacity=".1" stroke="#7aa2f7" stroke-opacity=".35"/><text x="126.6" y="225.5" class="bn-tag" fill="#7aa2f7">scikit-learn</text></g>
+  <rect x="742" y="196" width="14" height="26" rx="3" fill="#7aa2f7" fill-opacity="0.35" class="bn-up" style="animation-delay:0.00s"/><rect x="766" y="182" width="14" height="40" rx="3" fill="#7aa2f7" fill-opacity="0.48" class="bn-up" style="animation-delay:0.18s"/><rect x="790" y="188" width="14" height="34" rx="3" fill="#7aa2f7" fill-opacity="0.61" class="bn-up" style="animation-delay:0.36s"/><rect x="814" y="164" width="14" height="58" rx="3" fill="#7aa2f7" fill-opacity="0.74" class="bn-up" style="animation-delay:0.54s"/><rect x="838" y="150" width="14" height="72" rx="3" fill="#7aa2f7" fill-opacity="0.87" class="bn-up" style="animation-delay:0.72s"/><path d="M749,190 L773,176 L797,182 L821,158 L845,140" stroke="#bb9af7" stroke-width="2" fill="none" stroke-linecap="round" class="bn-draw"/><circle cx="845" cy="140" r="4" fill="#bb9af7" class="bn-pulse"/><g transform="translate(680,222) scale(1.25)"><g>
+  <ellipse cx="0" cy="1" rx="18" ry="3" fill="#000" opacity=".35"/>
+  <rect class="bb-legL" x="-10" y="-12" width="7" height="12" rx="3" fill="#565f89"/>
+  <rect class="bb-legR" x="3" y="-12" width="7" height="12" rx="3" fill="#565f89"/>
+  <g class="bb-bob">
+    <rect x="-14" y="-30" width="28" height="20" rx="6" fill="#d3d9f5"/>
+    <circle cx="0" cy="-20" r="3" fill="#7aa2f7"/>
+    <rect x="-25" y="-70" width="50" height="38" rx="8" fill="#0b0f1a" stroke="#d3d9f5" stroke-width="3"/>
+    <path d="M-25,-62 L-25,-63 Q-25,-70 -18,-70 L18,-70 Q25,-70 25,-63 L25,-62 Z" fill="#d3d9f5"/>
+    <circle cx="-18" cy="-65.5" r="1.7" fill="#f7768e"/><circle cx="-13" cy="-65.5" r="1.7" fill="#e0af68"/><circle cx="-8" cy="-65.5" r="1.7" fill="#9ece6a"/>
+    <g class=""><g class="bb-eyes"><rect x="-11" y="-52" width="6" height="10" rx="3" fill="#9ece6a"/><rect x="5" y="-52" width="6" height="10" rx="3" fill="#9ece6a"/></g></g>
+    <text x="-20" y="-35.5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="7" fill="#565f89">&gt;<tspan class="bb-cur">_</tspan></text>
+    
+  </g>
+</g></g>
+</g>
+<rect x=".5" y=".5" width="899" height="259" rx="16" fill="none" stroke="#1e2740"/>
+</svg>
